@@ -11,12 +11,16 @@ from app.schemas import (
     MemberListResponse,
     OutreachOutcomeCreate,
 )
+from app.database import Base
+from app import models
 
+Base.metadata.create_all(bind=engine)
 app = FastAPI(
     title="Juniper Golden Record Service",
     description="Idempotent ingest-and-merge service for ACO member records",
     version="1.0.0",
 )
+Base.metadata.create_all(bind=engine)
 
 # Demo tenant is configured by the server, not supplied by the API caller.
 TENANT_ID = os.getenv("TENANT_ID", "juniper-hills-aco")
