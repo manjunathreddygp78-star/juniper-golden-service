@@ -1,0 +1,60 @@
+{
+ "data": [
+  {
+   "member_id": "SYN-M-881732",
+   "code": "A1C-LAB",
+   "service_date": "2026-11-02",
+   "received_date": "2026-12-18",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-922278",
+   "code": "FLU",
+   "service_date": "2026-11-25",
+   "received_date": "2026-12-17",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-164917",
+   "code": "A1C-LAB",
+   "service_date": "2026-11-28",
+   "received_date": "2026-12-22",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-104278",
+   "code": "CBP",
+   "service_date": "2026-12-25",
+   "received_date": "2026-12-26",
+   "note": "closes_gap"
+  },
+  {
+   "member_id": "SYN-M-927383",
+   "code": "COL-E",
+   "service_date": "2026-12-25",
+   "received_date": "2026-12-26",
+   "note": "closes_gap"
+  },
+  {
+   "member_id": "SYN-M-216196",
+   "code": "FLU",
+   "service_date": "2026-11-01",
+   "received_date": "2026-12-17",
+   "note": "informational"
+  },
+  {
+   "member_id": "SYN-M-638478",
+   "code": "COL-E",
+   "service_date": "2026-12-27",
+   "received_date": "2026-12-29",
+   "note": "closes_gap"
+  },
+  {
+   "member_id": "SYN-M-239858",
+   "code": "COL-E",
+   "service_date": "2026-12-26",
+   "received_date": "2026-12-28",
+   "note": "closes_gap"
+  }
+ ]
+}
